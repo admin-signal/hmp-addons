@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.1
+
+- Show Home Assistant manufacturer and model in compatible HMP Admin device discovery.
+
 ## 0.8.0
 
 - Migrate both standard and durable Edge messaging to MQTT 5.0.
