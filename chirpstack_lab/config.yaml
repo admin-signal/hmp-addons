@@ -1,0 +1,21 @@
+name: SiteWatchIQ ChirpStack Lab
+slug: chirpstack_lab
+description: Local US915 sub-band 2 LoRaWAN server and Semtech UDP gateway bridge
+version: "0.1.0"
+arch: [aarch64]
+startup: application
+boot: manual
+init: true
+backup: cold
+timeout: 30
+ports:
+  1700/udp: 1700
+  8080/tcp: null
+ports_description:
+  1700/udp: Semtech UDP from the gateway on the trusted LAN
+  8080/tcp: Optional ChirpStack console on the trusted management LAN
+webui: "http://[HOST]:[PORT:8080]/"
+options: {}
+schema:
+  bootstrap_password: password?
+image: ghcr.io/admin-signal/chirpstack-lab
