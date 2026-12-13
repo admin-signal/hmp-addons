@@ -1,6 +1,6 @@
-# SiteWatchIQ ChirpStack Lab
+# SiteWatchIQ ChirpStack
 
-This ARM64 lab app uses US915 sub-band 2 with a local Semtech UDP gateway.
+This ARM64 app uses US915 sub-band 2 with a local Semtech UDP gateway.
 Installation requires authorized GHCR package-read access.
 
 Before first start, set a unique bootstrap password (at least 12 characters)
@@ -19,7 +19,7 @@ backups and retains its device keys and gateway records in private app data.
 Use the official Mosquitto broker app on the same HAOS appliance and
 configure a dedicated broker login named `chirpstack_export`. Keep MQTT
 host ports disabled for internal-only operation. Set `export_application_id`,
-`export_device_eui` and `export_mqtt_password` in this lab app and restart it.
+`export_device_eui` and `export_mqtt_password` in this app and restart it.
 Use a unique 12–128 character password with printable ASCII and no spaces.
 The bridge forwards the selected device's uplinks to the local MQTT broker.
 Clear the three export settings and restart to disable forwarding.

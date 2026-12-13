@@ -1,4 +1,4 @@
-name: SiteWatchIQ ChirpStack Lab
+name: SiteWatchIQ ChirpStack
 slug: chirpstack_lab
 description: Local US915 sub-band 2 LoRaWAN server and Semtech UDP gateway bridge
 version: "0.1.1"
