@@ -1,7 +1,7 @@
 name: SiteWatchIQ LoRaWAN Bridge
 slug: sw_lorawan
 description: Optional bridge from SiteWatchIQ ChirpStack to Home Assistant MQTT discovery
-version: "0.3.1"
+version: "0.3.2"
 arch: [aarch64, amd64]
 startup: application
 boot: auto
