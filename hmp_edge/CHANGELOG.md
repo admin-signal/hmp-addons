@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.2
+
+- Optional KNOT uplink reporting for durable installations with a dedicated read-only SSH account. Compatible HMP cloud support is required.
+
 ## 0.8.1
 
 - Show Home Assistant manufacturer and model in compatible HMP Admin device discovery.
