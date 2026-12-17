@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.3
+
+- Admin-enabled cellular reporting using the HAOS gateway and encrypted, temporary password delivery. Enable the site in Cellular Management. This replaces local SSH key setup.
+
 ## 0.8.2
 
 - Optional KNOT uplink reporting for durable installations with a dedicated read-only SSH account. Compatible HMP cloud support is required.
