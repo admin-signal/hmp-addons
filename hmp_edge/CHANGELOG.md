@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.7
+
+- Read reporting settings at durable startup, enrollment and on Admin request. No scheduled settings polling.
+
 ## 0.8.6
 
 - Add supported reporting interval reads and locked Beta changes with readback. Requires compatible Cloud support.
