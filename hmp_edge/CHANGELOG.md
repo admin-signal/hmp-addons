@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.5
+
+- Recover missing monitored EM300-ZLD reports with compatible local ChirpStack and Cloud support.
+
 ## 0.8.4
 
 - Backfill EM300-ZLD sensor history with the compatible LoRaWAN bridge and Cloud in durable mode.
