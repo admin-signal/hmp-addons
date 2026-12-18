@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.4
+
+- Backfill EM300-ZLD sensor history with the compatible LoRaWAN bridge and Cloud in durable mode.
+
 ## 0.8.3
 
 - Admin-enabled cellular reporting using the HAOS gateway and encrypted, temporary password delivery. Enable the site in Cellular Management. This replaces local SSH key setup.
