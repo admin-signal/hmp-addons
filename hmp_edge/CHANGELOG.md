@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.6
+
+- Add supported reporting interval reads and locked Beta changes with readback. Requires compatible Cloud support.
+
 ## 0.8.5
 
 - Recover missing monitored EM300-ZLD reports with compatible local ChirpStack and Cloud support.
