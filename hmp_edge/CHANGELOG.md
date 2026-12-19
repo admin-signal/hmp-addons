@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.8
+
+- Keep unchanged sensor and binary sensor reports at their Home Assistant report times. Update the LoRaWAN Bridge to 0.7.2 for repeated MQTT values.
+
 ## 0.8.7
 
 - Read reporting settings at durable startup, enrollment and on Admin request. No scheduled settings polling.
