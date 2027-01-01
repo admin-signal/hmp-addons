@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.11
+
+- Check the active KNOT route before recovery and during uploads. Report the Home Assistant time zone for weekly 4 AM backups.
+
 ## 0.8.10
 
 - Support weekly and on-demand encrypted full recovery backups without Recorder history using the local Home Assistant recovery automation.
