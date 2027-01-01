@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.10
+
+- Support weekly and on-demand encrypted full recovery backups without Recorder history using the local Home Assistant recovery automation.
+
 ## 0.8.9
 
 - Retrieve enrolled sensor history up to 365 days where Home Assistant Recorder has retained it.
