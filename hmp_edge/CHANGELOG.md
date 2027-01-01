@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.9
+
+- Retrieve enrolled sensor history up to 365 days where Home Assistant Recorder has retained it.
+- Report daily data disk capacity and available space to HMP Admin without extra permissions.
+
 ## 0.8.8
 
 - Keep unchanged sensor and binary sensor reports at their Home Assistant report times. Update the LoRaWAN Bridge to 0.7.2 for repeated MQTT values.
